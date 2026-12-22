@@ -28,3 +28,12 @@ I've written production code in C, C++, C#, Python, and Java.  I've worked on te
 ![](https://img.shields.io/badge/Tools-Docker-informational?style=flat&logo=docker&logoColor=white&color=red)
 ![](https://img.shields.io/badge/Tools-Kubernetes-informational?style=flat&logo=kubernetes&logoColor=white&color=red)
 
+
+## &#x1f4c8; GitHub Stats
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=davidgood&layout=donut&langs_count=4&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=davidgood&layout=donut&langs_count=4&theme=dark_github)
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=davidgood&rank_icon=github&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=davidgood&rank_icon=github&show_icons=true&include_all_commits=true&theme=dark_github)
+
+
+
