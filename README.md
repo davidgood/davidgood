@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hello, World. I'm David. 👋
 
-<!--
-**davidgood/davidgood** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer by trade, computer scientist by education, professor by choice, and tinkerer by compulsion.
 
-Here are some ideas to get you started:
+After years of building software and leading engineering teams, I ventured into academia. I'm now an Assistant Professor of Computer Science at Walsh University, teaching students how to solve problems with computers rather than simply how to write code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Carnegie Mellon alumnus with a soft spot for elegant architectures, open-source software, Linux, distributed systems, and projects that inevitably spiral into something much larger than originally intended.
+
+I have a Kubernetes cluster at home because apparently a single server would have been too reasonable.
+
+I enjoy learning new languages, exploring emerging technologies, mentoring students, and finding increasingly sophisticated solutions to remarkably simple problems.
+
+I've written production code in C, C++, C#, Python, and Java.  I've worked on tech stacks that don't exist anymore and learn new ones every week.
+
+**My backlog is infinite. My curiosity is worse.**
+
+## Things I work with
+![](https://img.shields.io/badge/OS-CachyOS-Informational?style=flat&logo=linux&logoColor=white&color=red)
+![](https://img.shields.io/badge/Editor-JetBrains-informational?style=flat&logo=jetbrains&logoColor=white&color=red)
+![](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=red)
+![](https://img.shields.io/badge/Code-C-informational?style=flat&logo=c&logoColor=white&color=red)
+![](https://img.shields.io/badge/Code-C++-informational?style=flat&logo=cplusplus&logoColor=white&color=red)
+![](https://img.shields.io/badge/Code-Golang-informational?style=flat&logo=go&logoColor=white&color=red)
+![](https://img.shields.io/badge/Code-Rust-informational?style=flat&logo=rust&logoColor=white&color=red)
+![](https://img.shields.io/badge/Code-C#-informational?style=flat&logo=dotnet&logoColor=white&color=red)
+![](https://img.shields.io/badge/Shell-Bash-informational?style=flat&logo=gnu-bash&logoColor=white&color=red)
+![](https://img.shields.io/badge/Tools-PostgreSQL-informational?style=flat&logo=postgresql&logoColor=white&color=red)
+![](https://img.shields.io/badge/Tools-Docker-informational?style=flat&logo=docker&logoColor=white&color=red)
+![](https://img.shields.io/badge/Tools-Kubernetes-informational?style=flat&logo=kubernetes&logoColor=white&color=red)
+
