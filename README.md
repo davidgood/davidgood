@@ -15,7 +15,7 @@ I've written production code in C, C++, C#, Python, and Java.  I've worked on te
 **My backlog is infinite. My curiosity is worse.**
 
 ## Things I work with
-![](https://img.shields.io/badge/OS-CachyOS-Informational?style=flat&logo=linux&logoColor=white&color=red)
+![](https://img.shields.io/badge/OS-CachyOS-Informational?style=flat&logo=linux&logoColor=white&color=brightgreen)
 ![](https://img.shields.io/badge/Editor-JetBrains-informational?style=flat&logo=jetbrains&logoColor=white&color=red)
 ![](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=red)
 ![](https://img.shields.io/badge/Code-C-informational?style=flat&logo=c&logoColor=white&color=red)
