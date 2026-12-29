@@ -10,7 +10,7 @@ I have a Kubernetes cluster at home because apparently a single server would hav
 
 I enjoy learning new languages, exploring emerging technologies, mentoring students, and finding increasingly sophisticated solutions to remarkably simple problems.
 
-I've written production code in C, C++, C#, Python, and Java.  I've worked on tech stacks that don't exist anymore and learn new ones every week.
+I've written production code in C, C++, C#, Python, and Java.  I've worked on tech stacks that no longer exist and learn new ones every week.
 
 **My backlog is infinite. My curiosity is worse.**
 
